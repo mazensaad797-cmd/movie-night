@@ -3,12 +3,26 @@ body {
     background-color: #000000;
     font-family: "Roboto", sans-serif;
 }
-.header {
-    background-color: #00e400;
-    margin: 30px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 30px 70px;
-    border-radius: 30px;
+.slider {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.slider img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: auto;
+    height: auto;
+    object-fit: cover;
+    opacity: 0;
+    animation: fade 5s infinite;
+    animation-delay: 1s;
+}
+@keyframes fade {
+    0% { opacity: 0; }
+    25% { opacity: 1; }
+    75% { opacity: 1; }
+    100% { opacity: 0; }
 }
