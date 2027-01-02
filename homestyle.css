@@ -57,6 +57,14 @@ body {
 }
 .cards-container {
     padding: 20px 20px 0 20px;
+    background-color: #00000000;
+    border-radius: 30px;
+    color: #ffffff;
+}
+.card {
     background-color: #343434;
     border-radius: 20px;
+    padding: 20px;
+    margin-top: 20px;
+    color: #ffffff;
 }
